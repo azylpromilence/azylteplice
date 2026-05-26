@@ -1,0 +1,289 @@
+                       <!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azyl pro milence | Dubí u Teplic</title>
+    <!-- Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #d4af37; /* Zlatá pro nádech luxusu */
+            --dark: #121212;
+            --dark-accent: #1e1e1e;
+            --text-light: #f4f4f4;
+            --text-muted: #b0b0b0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero sekce */
+        header {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('1.jpg') center/cover no-repeat;
+            padding: 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1.5s forwards;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            color: var(--primary);
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .hero-price {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            color: #fff;
+        }
+
+        .phone-btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: var(--primary);
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .phone-btn:hover {
+            transform: scale(1.05);
+            background-color: #fff;
+        }
+
+        /* Sekce s popisem */
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: var(--dark-accent);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #333;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            border-bottom: 1px solid var(--primary);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        p {
+            margin-bottom: 20px;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .highlight {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Galerie */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 40px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.4s ease, filter 0.4s ease;
+            filter: grayscale(30%);
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+            filter: grayscale(0%);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            background: #0a0a0a;
+            color: var(--text-muted);
+        }
+
+        .footer-info {
+            border-top: 1px solid #333;
+            padding-top: 30px;
+            margin-top: 30px;
+        }
+
+        /* Animace */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Mobilní optimalizace */
+        @media (max-width: 600px) {
+            .card { padding: 25px; }
+            h1 { font-size: 2.2rem; }
+            .phone-btn { width: 100%; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero sekce -->
+    <header>
+        <div class="hero-content">
+            <h1>Azyl pro milence</h1>
+            <p style="color: #fff; font-size: 1.2rem;">Okr. Teplice, Dubí, Ruská 407/97</p>
+            <div class="hero-price">
+                700 Kč / 4 hodiny • 1200 Kč / NOC
+            </div>
+            <a href="tel:+420603211816" class="phone-btn">📞 603 211 816</a>
+        </div>
+    </header>
+
+    <!-- Hlavní obsah -->
+    <section>
+        <div class="card reveal">
+            <h2>Maximální diskrétnost</h2>
+            <p>Jedná se o <span class="highlight">velmi diskrétní ubytování</span> v rodinném domě. Na domě nejsou žádné nápisy či reklamy propagující ubytovací služby. Vypadá to spíše, jako byste jeli k někomu známému na návštěvu.</p>
+            <p>Parkování je zajištěno přímo <span class="highlight">v zahradě pár kroků od vchodu</span>. Na Vaše auto není ze silnice vidět. Parkování je od ulice odděleno branou a nikdo cizí sem nemá přístup. Odejet však můžete kdykoli, bránu si můžete sami zevnitř otevřít.</p>
+        </div>
+
+        <div class="card reveal">
+            <h2>Vybavení apartmánu</h2>
+            <p>V každém apartmánu je malá kuchyňka s lednicí, mikrovlnou troubou a rychlovarnou konvicí. V ceně je pro Vás připravena <span class="highlight">minerálka v lednici</span> a možnost uvařit si kávu a čaj.</p>
+            <p>Každý apartmán má prostornou koupelnu s vanou. Mýdlo a pěna do koupele jsou v ceně, stejně jako čisté povlečení, prostěradla a dva ručníky.</p>
+        </div>
+
+        <div class="card reveal">
+            <h2>Ceník a rezervace</h2>
+            <p>• <span class="highlight">700 Kč</span> – celý dvoulůžkový apartmán (do 4 hodin pobytu)<br>
+               • <span class="highlight">1200 Kč</span> – celá noc</p>
+            <p>Objednávky a případné další dotazy provádějte prosím <strong>pouze telefonicky</strong>. Na SMS ani e-mail nereaguji.</p>
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="tel:+420603211816" class="phone-btn">Zavolat: 603 211 816</a>
+            </div>
+        </div>
+
+        <h2 class="reveal">Fotogalerie</h2>
+        <div class="gallery reveal">
+            <img src="1.jpg" alt="Foto 1" onclick="console.log('Zvětšit obrázek')">
+            <img src="2.jpg" alt="Foto 2">
+            <img src="3.jpg" alt="Foto 3">
+            <img src="4.jpg" alt="Foto 4">
+            <img src="5.jpg" alt="Foto 5">
+            <img src="6.jpg" alt="Foto 6">
+            <img src="7.jpg" alt="Foto 7">
+<img src="8.jpg" alt="Foto 8">
+<img src="9.jpg" alt="Foto 9">
+<img src="10.jpg" alt="Foto 10">
+<img src="11.jpg" alt="Foto 11">
+<img src="12.jpg" alt="Foto 12">
+<img src="13.jpg" alt="Foto 13">
+<img src="14.jpg" alt="Foto 14">
+<img src="15.jpg" alt="Foto 15">
+<img src="16.jpg" alt="Foto 16">
+<img src="17.jpg" alt="Foto 17">
+<img src="18.jpg" alt="Foto 18">
+<img src="19.jpg" alt="Foto 19">
+<img src="20.jpg" alt="Foto 20">
+
+
+
+
+
+
+
+
+
+        </div>
+
+        <div class="card reveal" style="margin-top: 60px;">
+            <h2>Horská chalupa</h2>
+            <p>Dále nabízím ke stejným účelům nebo k rekreaci také <strong>HORSKOU CHALUPU</strong>. Pro více informací mě kontaktujte telefonicky.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Azyl pro milence - Dubí u Teplic</p>
+        <p>Diskrétnost a čistota na prvním místě.</p>
+        <div class="footer-info">
+            <p>© 2026 .</p>
+        </div>
+    </footer>
+
+    <script>
+        // Funkce pro odhalování prvků při posouvání (scroll animation)
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+
+        // Spustit jednou při načtení
+        reveal();
+    </script>
+</body>
+</html>
